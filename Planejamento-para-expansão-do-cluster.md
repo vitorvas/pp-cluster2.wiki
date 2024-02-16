@@ -51,7 +51,7 @@ A evolução computacional oferece a possibilidade de acoplar ambos os fenômeno
 
 ## O cluster
 
-![Cluster LTHN](https://github.com/vitorvas/pp-cluster2/blob/master/images/cluster-rede.svg.png)[1]
+![Cluster LTHN\label{cluster}](https://github.com/vitorvas/pp-cluster2/blob/master/images/cluster-rede.svg.png)
 
 ## A expansão
 
@@ -60,7 +60,7 @@ A evolução computacional oferece a possibilidade de acoplar ambos os fenômeno
 
 ### Máquinas existentes
 
-Na figura[1]
+Na figura \ref{cluster}
 
 #### Memória RAM
 
