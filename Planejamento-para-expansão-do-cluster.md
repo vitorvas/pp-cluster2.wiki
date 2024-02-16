@@ -74,10 +74,12 @@ obtendo 4 máquinas com 64Gb de RAM cada e utilizando todos os *slots* disponív
 memória RAM já disponível. Paralelamente, se pretende adquirir 16 módulos de memória compatíveis de 32Gb da capacidade instalando-se 4 desses módulos 
 nos nós que tiveram sua memória removida, totalizando 128Gb para cada nó. A configuração final do sistema para esta expansão seria:
 
+```
 | Nós | Memória total por nó | # de módulos | RAM por módulo |
 | --- | --- | --- | --- | --- |
 | 4 | 32 Gb | 8 | 8 Gb |
 | 4 | 128Gb | 4 | 32 Gb |
+```
 
 
 
