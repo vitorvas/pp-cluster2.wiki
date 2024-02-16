@@ -55,7 +55,11 @@ A evolução computacional oferece a possibilidade de acoplar ambos os fenômeno
 
 ## A expansão
 
+> [!NOTE]
+> Temos que detalhar aqui.
+
 ### Máquinas existentes
+
 
 #### Memória RAM
 
