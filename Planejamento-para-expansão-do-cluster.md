@@ -69,6 +69,18 @@ DIMM, 4GB, 2400, 1RX8, 4G, DDR4, R | Quantidade:8
 
 #### Memória RAM
 
+O projeto de expansão consiste em aproveitar todas as memórias disponíveis hoje nos 8 nós (8x8x4Gb) e instalá-las em apenas 4 nós, 
+obtendo 4 máquinas com 64Gb de RAM cada e utilizando todos os *slots* disponíveis. Essa etapa da expansão ocorre sem custos, apenas remanejando 
+memória RAM já disponível. Paralelamente, se pretende adquirir 16 módulos de memória compatíveis de 32Gb da capacidade instalando-se 4 desses módulos 
+nos nós que tiveram sua memória removida, totalizando 128Gb para cada nó. A configuração final do sistema para esta expansão seria:
+
+| Nós | Memória total por nó | # de módulos | RAM por módulo |
+| --- | --- | --- | --- | --- |
+| 4 | 32 Gb | 8 | 8 Gb |
+| 4 | 128Gb | 4 | 32 Gb |
+
+
+
 #### Memória de armazenamento (*hard-disks*)
 
 ### Novas máquinas
