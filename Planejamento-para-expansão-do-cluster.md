@@ -60,7 +60,7 @@ A evolução computacional oferece a possibilidade de acoplar ambos os fenômeno
 
 ### Máquinas existentes
 
-Na figura \ref{cluster}
+Na figura \ref{cluster} é possível ver ao lado direito da imagem os oito *cluster nodes*. 
 
 #### Memória RAM
 
