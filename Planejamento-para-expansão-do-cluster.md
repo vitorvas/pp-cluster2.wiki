@@ -60,7 +60,12 @@ A evolução computacional oferece a possibilidade de acoplar ambos os fenômeno
 
 ### Máquinas existentes
 
-Na figura \ref{cluster} é possível ver ao lado direito da imagem os oito *cluster nodes*. 
+Na figura \ref{cluster} é possível ver ao lado direito da imagem os oito *cluster nodes*. Todas são máquinas idênticas. Esses equipamentos são expansíveis, de modo que é possível uma melhora inicial da capacidade do cluster sem grandes investimentos. Os nós contam hoje com:
+
+- 8 pentes de memória DIMM de 4Gb de capacidade, todas DDR4 e de 2400Mhz.
+```
+DIMM, 4GB, 2400, 1RX8, 4G, DDR4, R | Quantidade:8 
+```
 
 #### Memória RAM
 
