@@ -51,6 +51,8 @@ A evolução computacional oferece a possibilidade de acoplar ambos os fenômeno
 
 ## O cluster
 
+![Cluster LTHN](https://github.com/vitorvas/pp-cluster2/blob/master/images/cluster-rede.svg.png)
+
 ## A expansão
 
 ### Máquinas existentes
