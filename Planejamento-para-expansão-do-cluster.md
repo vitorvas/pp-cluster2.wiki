@@ -74,22 +74,42 @@ obtendo 4 máquinas com 64Gb de RAM cada e utilizando todos os *slots* disponív
 memória RAM já disponível. Paralelamente, se pretende adquirir 16 módulos de memória compatíveis de 32Gb da capacidade instalando-se 4 desses módulos 
 nos nós que tiveram sua memória removida, totalizando 128Gb para cada nó. A configuração final do sistema para esta expansão seria:
 
- Nós | Memória total por nó | n de módulos | RAM por módulo 
- --- | --- | --- | --- | --- 
- 4 | 32 Gb | 8 | 8 Gb 
- 4 | 128Gb | 4 | 32 Gb 
+| Nós | Memória total por nó | n de módulos | RAM por módulo |
+| --- | --- | --- | --- | --- |
+| 4 | 32 Gb | 8 | 8 Gb |
+| 4 | 128Gb | 4 | 32 Gb |
 
+- [Link para cotação](https://www.kingstonstore.com.br/products/ksm26ed8-32hc) 
 
-
+O custo previsto para essa expansão é de 16xR$1500,00 = R$24000,00.
 
 #### Memória de armazenamento (*hard-disks*)
+
+> [!NOTE]
+> André, se você já tiver os preços dos SSDs a gente já coloca aqui fazendo a conta de 3 por máquina. Ou seja, 24 SSDs pra gente botar RAID
+> em cada uma das máquinas atuais. Pras máquinas novas a gente já pode especificar que elas venham com 3 HDs.
 
 ### Novas máquinas
 
 ### Servidor 2 (ou *player2*)
 
-### *desktops*
+### *Desktops*
+
+Certamente o eixo mais simples na expansão da capacidade produtiva do LTHN, pretende-se a aquisição de 6 máquinas Desktop com capacidade gráfica 
+dedicada mas de médio porte. Esses equipamentos serão destinados ao trabalho de dia-a-dia nas etapas pré e pós simulação, visualização (de modelos menos complexos), prototipação de malhas e demais atividades científicas (redação, preparação de apresentações, etc.).
+
 
 ### GPGPUs
 
+A sigla GPGPU significa *General Purpose Graphical Processing Unit*, ou Unidades de Processamento Gráfico de Uso Geral. Mais simples do que a sigla é a explicação do seu significado: este é o termo usado para o uso de placas gráficas (ou placas de vídeo) para processamento de dados. As placas de vídeo, 
+até outrora utilizadas para exibir a saída gráfica dos computadores, se mostraram excelente alternativa para o processamento de dados de alto desempenho. 
+Suas características de processamento vetorial e alto desempenho em operações/Watt as tornaram atrativas para além da exibição de gráficos.
+
+Com dois dos softwares atualmente empregados no LTHN habilitados a tirar proveito deste tipo de hardware (também chamados de aceleradores), a aquisição 
+de novas máquinas/nós dotados de placas gráficas (comumente chamadas de GPUs) permitirá uma aumento na capacidade de computação científica do cluster 
+do LTHN imediatamente, além de oferecer possibilidades de linhas de investigação científica com o uso de GPUs.
+
 ### *Switch
+
+> [!WARNING]
+> Precisamos mesmo? As máquinas podem voltar a usar a conexão de 10Gbits (uma para cada nó). Eu preciso ler mais sobre o *Gluster* para conseguir especificar isso. Sobre tudo se colocármos RAID3, RAID4 ou RAID5 como pretendemos.
