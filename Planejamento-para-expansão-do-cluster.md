@@ -36,6 +36,19 @@ O *workflow* de simulações CFD podem ser simplificados em quatro etapas distin
 
 ### Neutrônica
 
+O processo de simulação neutrônica é similar ao do CFD, mas (geralmente) sem a etapa de geração de malha. Na vasta maioria das simulações neutrônicas as geometrias do modelo a ser simulado são geradas pelo método CSG (*Constructive Solid Geometry*). Neste método, a geometria é descrita e construída por sucessivas operações matemáticas entre sólidos. Há também o uso de repetições (*lattices*) para estruturas formadas por muitos elemenetos idênticos. Importante ressaltar que hoje já são realizadas simulações neutrônicas utilizando-se de malhas de diversos tipos. Entretanto, quase sempre, neste tipo de simulação as malhas são geradas para simulações CFD e depois utilizadas para capturar os fenômenos neutrônicos. Isso dito, podemos dividir o *workflow* tipico na neutrônica em 3 etapas: 1) modelagem, 2) simulação e 3) pós-processamento/análise.
+
+1. A modelagem consiste tanto em construir a geometria quanto em definir as características físicas do modelo a ser simulado. Frequentemente é necessário gerar seções de choque microscópicas específicas para determinado modelo ou a temperaturas específicas para outros modelos. Neste caso, o processo ganha muito em complexidade e, em alguns casos, esta etapa pode até mesmo ser considerada uma etapa anterior de pré-processamento. Geralmente esta etapa (com ou sem a geração de seções de choque específicas) é feita em uma máquina *desktop*. A geração de seções de choque pode exigir mais memória RAM do que numa máquina *desktop* padrão ou, eventualmente, ser feita no próprio cluster caso os softwares para isso sejam compatíveis e/ou estejam disponíveis.
+
+2. A etapa de simulação é feita no cluster. O método de Monte Carlo é considerado "embaraçosamente paralelo" no jargão de Computação. Isso quer dizer, na prática, que os processos de simulação são totalmente independentes o que faz com que a simulação neutrônica por esse método seja tão precisa quanto mais histórias possam ser simuladas. E, obviamente, com mais poder computacional, mais delas podem ser simuladas. Entretanto, há complicadores para simulações neutrônicas de queima, onde se queira simulaor o inventário isotópico de determinado material. Isso ocorre pela natureza das seções de choque microscópicas, que não apenas têm que ser calculadas a priori, mas que não possuem funções matemáticas para descrevê-las. Isso faz com que um *enorme* volume de dados seja necessário para levar a cabo simulações. O software Serpent, especificamente, exige grande quantidade de memória RAM para executar algumas das simulações propostas no âmbito do LTHN. A tal ponto que, com os equipamentos atuais, já não é possível levar a cabo alguns dos trabalhos científicos propostos.
+
+3. O pós-processamento é, provavelmente, o processo menos complexo das simulações neutrônicas. Quase sempre é feito em máquinas *desktop* padrão com capacidade para executar scripts e/ou pequenos programas de análise de dados. Assim como a etapa equivalente nas simulações CFD, caso seja esperada visualização de dados - em especial de simulações com malhas - uma placa gráfica de alto desempenho passa a ser desejável/necessária.
+
+
+### CFD + neutrônica = Física acoplada
+
+
+
 ## O cluster
 
 ## A expansão
