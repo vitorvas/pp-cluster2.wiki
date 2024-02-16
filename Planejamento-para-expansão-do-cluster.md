@@ -47,7 +47,7 @@ O processo de simulação neutrônica é similar ao do CFD, mas (geralmente) sem
 
 ### CFD + neutrônica = Física acoplada
 
-
+A evolução computacional oferece a possibilidade de acoplar ambos os fenômenos físicos apresentados. Grosso modo, são chamados cálculos acoplados quando é usado um software para cálculo CFD e outro para neutrônica e ambos se comunicam de modo a capturar as influências de um fenômoeno no outro. Nestes casos, a complexidade cresce não só pela demanda computacional mas também pelo detalhamento na comunicação entre softwares e suas demandas computacionais. Dois software rodando ao mesmo tempo são duas demandas de memória RAM ao mesmo tempo. O sistema de cálculos, em outras palavras, o cluster, deve ser capaz de lidar com essas demandas.
 
 ## O cluster
 
