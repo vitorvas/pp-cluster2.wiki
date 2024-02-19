@@ -110,8 +110,10 @@ de instalar até 8 discos rígidos por nó, bastando apenas a impressão dos est
 sistema RAID de redundância de informação no cluster LTHN. Para isso consideramos um sistema RAID4 e serão necessários 3 discos rígidos por nó, 
 totalizando:
 
+```
 3 discos x 8 nós = 24 discos rígidos SSD de 480Gb.
-  
+```
+
 ### *Switch
 
 > [!WARNING]
