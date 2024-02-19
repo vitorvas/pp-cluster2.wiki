@@ -87,9 +87,9 @@ memória RAM já disponível. Paralelamente, se pretende adquirir 16 módulos de
 nos nós que tiveram sua memória removida, totalizando 128Gb para cada nó. A configuração final do sistema para esta expansão seria:
 
 | Nós | Memória total por nó | n de módulos | RAM por módulo |
-| --- | --- | --- | --- | --- |
-| 4 | 32 Gb | 8 | 8 Gb |
-| 4 | 128Gb | 4 | 32 Gb |
+| --- | ---                  | ---          | ---            |
+| 4   | 32 Gb                | 8            | 8 Gb           |
+| 4   | 128Gb                | 4            | 32 Gb          |
 
 - [Link para cotação](https://www.kingstonstore.com.br/products/ksm26ed8-32hc) 
 
