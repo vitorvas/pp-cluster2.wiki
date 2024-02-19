@@ -101,6 +101,17 @@ O custo previsto para essa expansão é de 16xR$1500,00 = R$24000,00.
 > André, se você já tiver os preços dos SSDs a gente já coloca aqui fazendo a conta de 3 por máquina. Ou seja, 24 SSDs pra gente botar RAID
 > em cada uma das máquinas atuais. Pras máquinas novas a gente já pode especificar que elas venham com 3 HDs.
 
+No modelo de servidor Precision Rack 7910, são necessários "estojos" que servem para acomodar os díscos rígidos e permitirem o encaixe destes no 
+servidor. Ocorre que os estojos são caros, chegando a custar algumas vezes o valor de um disco rígido. Dessa forma, o cluster opera apenas com um 
+disco rígido por nó, longe da situação ideal.
+
+O problema dos estojos foi resolvido com o projeto e confecção de um estojo similar construído via impressão 3D. Dessa forma, hoje temos a capacidade 
+de instalar até 8 discos rígidos por nó, bastando apenas a impressão dos estojos. Desse modo, não há mais impedimentos técnicos para implementar um 
+sistema RAID de redundância de informação no cluster LTHN. Para isso consideramos um sistema RAID4 e serão necessários 3 discos rígidos por nó, 
+totalizando:
+
+3 discos x 8 nós = 24 discos rígidos SSD de 480Gb.
+  
 ### *Switch
 
 > [!WARNING]
